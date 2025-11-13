@@ -51,7 +51,7 @@ Hypertension & Scholarship: Unified all truthy/falsey values → Yes / No
 Checked numerical columns using apt.describe() → No significant outliers found ✅
 
 7️⃣ Saving the Cleaned Dataset
-apt.to_csv('cleaned_medical_appointments.csv', index=False)
+apt.to_csv('appointment_cleaned3.csv', index=False)
 
 ✅ Summary
 
